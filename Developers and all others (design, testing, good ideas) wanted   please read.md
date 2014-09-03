@@ -14,6 +14,7 @@ http://zeroconf.sourceforge.net/
 and/or
 http://www.avahi.org/
 A system which facilitates service discovery on a local network via the mDNS/DNS-SD protocol suite.
++ avahi / zeroconf is incorporated into AEBL
 
 https://github.com/jabberd2/jabberd2
 The next generation of the jabberd project. It has been rewritten from the ground up to be scalable, architecturally sound and to support the latest XMPP Extension Protocols coming out of the XSF.
@@ -40,6 +41,10 @@ Certain tools as listed above may be merged into the AEBL project, but becoming 
 The core languages used for AEBL are C and Go lang ( http://golang.org/ ).  While much of AEBL is currently bash scripted, this does not lend itself well for cross platform integration, whereas C and Go will enable that future path.  Many of the projects above are C based and that was partly a condition of their incorporation and use in AEBL, although capabilities and efficiency were the primary reason.  Certain projects, and therefore code, is in other languages including perl, python, ruby and javascript.  As much and where possible, the code will be converted to C and/or Go to keep the code base consistent.
 
 AEBL is being developed with the developer in mind.  We want to be sure that developers can provide needed and useful add ons and tools for the control and function of AEBL, including helper apps and blade like packages.
+
+AEBL uses a (modified) [rolling release](http://en.wikipedia.org/wiki/Rolling_release) publishing method.  Modified in the sense that AEBL does use a version system, but versions are a lock step in the development cycle for new installs, but every installed system should upgrade through a patch and sync method.
+
+It could be said that AEBL uses a modified [SCRUM](http://en.wikipedia.org/wiki/Scrum_%28software_development%29) development methodology, which incorporates aspects of SCRUM, as well as [RAD](http://en.wikipedia.org/wiki/Rapid_application_development), [XP](http://en.wikipedia.org/wiki/Extreme_programming), and [Prototyping](http://en.wikipedia.org/wiki/Software_prototyping) (in the testing / pre and to beta releases).  So I'll just call it the AEBL methodology.  What this means is, in conjunction with rolling releases, releases / patches are done on an ongoing basis, whether that be once a week, daily, or however necessary.  Collaboration will be self organizing, without a (daily, or ever) face-to-face requirement (as SCRUM requires), while collaboration will occur as often as necessary by what ever means. As with the XP, RAD and Prototype methodologies, it is strongly encouraged for quick prototyping and testing of new functions/features, using XP / RAD to get it production ready and into a patch / release as quickly as possible.  The idea of blades, or code and functions that do not effect other aspects of the system, at least not directly, favour these methods and also encourage the modular nature of AEBL of "pick and choose" functionality.
 
 Of course, as mentioned above, we are not just looking for developers to help out.  We are looking for all aspects of technology professionals as well as business, design, marketing/pr, and even people with sciences background who can help with cross discipline interests (sensors, algorithms, etc.)
 
