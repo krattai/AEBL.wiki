@@ -16,7 +16,7 @@ You need a bit of patience. B)
 
 **Raspberry Pi model B**
 
-OK, you need a Model B Raspberry Pi which comes with 512MB of RAM (there is a B+, which should work as well):
+OK, you need a Model B Raspberry Pi which comes with 512MB of RAM (there is a B+, which should work as well):<br>
 http://www.raspberrypi.org/product/model-b/
 
 There are a number of online shops to get your Raspberry Pi. When you get it, you do not need to get the SD card if you have one available. You SHOULD get a power supply rated for your geographical location, although you can power the device plugged into a USB source (such as a computer or a capable TV or monitor or portable battery pack or ...) with a standard USB to microUSB cable. And, you should get an enclosure to keep the electronic bits out of harm's way. If you get a kit (which might be recommended), you will get the power adapter and possibly a SD card and enclosure.
@@ -47,12 +47,15 @@ Wifi works. But when it comes to a stable, fast and reliable connection, especia
 
 **On to the .img file**
 
-Unless you obtain a bootable AEBL SD card, you need to create one. For that, you need the current AEBL image which can be downloaded from dropbox:
-https://www.dropbox.com/s/tf0wgewtjqqcu1l/140815-aeblpi.img
+Unless you obtain a bootable AEBL SD card, you need to create one. For that, you need the current AEBL image which can be downloaded from dropbox:<br>
+https://www.dropbox.com/s/lj0r6yia4tsnz8w/140815-aeblpi.img.7z?dl=0
 
-WARNING: The image is 2.7GB. This could be important to note for those with slow connections or bandwidth limits.
+WARNING: The image is ~680MB. This could be important to note for those with slow connections or bandwidth limits.
 
-Did we mention it is 2.7GB? It is as small as we could make it, thankfully it's not 8GB. Even though it is small(ish) in size, once installed, it will expand to use your entire SD card. so for our own personal use, we use a 64GB SD card. :)
+This file is compressed down from it's 2.7GB original image size using the open source, 7zip algorithms.  Your computer may be capable of reading and decompressing 7zip files, but if not, please get 7zip from it's home page:<br>
+http://www.7-zip.org/
+
+Did we mention the image is 2.7GB? It is as small as we could make it, thankfully it's not 8GB. Even though it is small(ish) in size, once installed, it will expand to use your entire SD card. so for our own personal use, we use a 64GB SD card. :)
 
 Otherwise... we don't talk much about the size of the image.
 
@@ -62,28 +65,28 @@ NB: Please be sure to keep a copy of the image, in the event that you ever need 
 
 Mac people... sorry, you are on your own. If we knew of a good tool on a Mac to write images to SD card, we would mention it here -> (this space intentionally left blank)
 
-Seriously, if you know of a good tool (or if we eventually find out about one), we will mention it here. Oh, apparently there ARE tools:
+Seriously, if you know of a good tool (or if we eventually find out about one), we will mention it here. Oh, apparently there ARE tools:<br>
 http://elinux.org/RPi_Easy_SD_Card_Setup#Flashing_the_SD_card_using_Mac_OSX
 
 What we WILL NOT mention, is HOW to write the image to the SD card, as that is dependent on the software you use, so read your manuals.
 
 So, you need a computer, of course, and that computer should have an appropriate SD card reader installed, or you should get an external, USB SD card reader and plug it into your computer.
 
-For Windows, the WinImage utility is probably the go to tool:
+For Windows, the WinImage utility is probably the go to tool:<br>
 http://www.winimage.com/
 
-For Linux, a tool such as ImageWriter works well for this purpose (yes, we use Ubuntu):
+For Linux, a tool such as ImageWriter works well for this purpose (yes, we use Ubuntu):<br>
 https://apps.ubuntu.com/cat/applications/precise/usb-imagewriter/
 
 Now, ImageWriter is only available on Ubuntu 10.04 to 12.10, so this may not be an option for you. Check your linux distribution for possible graphical tools to burn a .img file to SD card.
 
-Of course, you could always fall back to the trusty DD tool, but for support purposes, we prefer to recommend something that is point and click. Here's what RPi says about this:
+Of course, you could always fall back to the trusty DD tool, but for support purposes, we prefer to recommend something that is point and click. Here's what RPi says about this:<br>
 http://elinux.org/RPi_Easy_SD_Card_Setup#Flashing_the_SD_Card_using_Linux_.28including_on_a_Pi.21.29
 
-And Ubuntu says this about writing to SD cards (see below ImageWriter for DD instructions):
+And Ubuntu says this about writing to SD cards (see below ImageWriter for DD instructions):<br>
 https://help.ubuntu.com/community/Installation/FromImgFiles#Ubuntu
 
-Basically, the function is something like this:
+Basically, the function is something like this:<br>
 sudo dd if=/path/to/downloaded.img of=/dev/devicenode bs=1M
 
 Where if (input file) is the AEBL image path and name and of (output file) is the device id of the SD card you are writing to.
