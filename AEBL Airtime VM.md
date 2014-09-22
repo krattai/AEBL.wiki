@@ -1,5 +1,7 @@
 The Airtime VM images is compressed from 2.6GB to 0.98GB using 7zip.  For linux, you'll need to install p7zip or p7zip-full.
 
+![Airtime screenshot](https://github.com/krattai/AEBL/blob/master/interfaces/ATS_VM/docs/airtime.2.5.1-small.png)
+
 The file is located here:
 https://www.dropbox.com/s/ojvw90ce3subom0/ATS_vm.7z?dl=0
 
@@ -41,4 +43,5 @@ If you cannot log in with those addresses above, you may need to install Bonjour
 
 For any potential support, please visit:
 https://github.com/krattai/AEBL
+
 
