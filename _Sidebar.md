@@ -3,4 +3,5 @@
 [**Developer info**](https://github.com/krattai/AEBL/wiki/Developers)<br>
 [**Designers**](https://github.com/krattai/AEBL/wiki/Designers)<br>
 [**Testers and maintainers**](https://github.com/krattai/AEBL/wiki/Testers-and-maintainers)<br>
-[**AEBL Airtime VM**](https://github.com/krattai/AEBL/wiki/AEBL-Airtime-VM)
+[**AEBL Airtime VM**](https://github.com/krattai/AEBL/wiki/AEBL-Airtime-VM)<br>
+[**Business opportunities?**](https://github.com/krattai/AEBL/wiki/Business)
