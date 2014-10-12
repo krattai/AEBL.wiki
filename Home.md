@@ -15,4 +15,4 @@ For those interested in trying it out, you will need a Raspberry Pi (should be t
 The current image is located on dropbox as a ~680MB compressed (from it's uncompressed 2.7GB size, using 7zip) file, here:<br>
 https://www.dropbox.com/s/lj0r6yia4tsnz8w/140815-aeblpi.img.7z?dl=0
 
-To have your own AEBL moblie media device, you currently need to make your own. Go to the AEBL wiki page on [Installation]
+To have your own AEBL moblie media device, you currently need to make your own. Go to the AEBL wiki page on [Installation](https://github.com/krattai/AEBL/wiki/Installation)
