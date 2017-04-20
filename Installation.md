@@ -48,14 +48,14 @@ Wifi works. But when it comes to a stable, fast and reliable connection, especia
 **On to the .img file**
 
 Unless you obtain a bootable AEBL SD card, you need to create one. For that, you need the current AEBL image which can be downloaded from dropbox:<br>
-https://www.dropbox.com/s/lj0r6yia4tsnz8w/140815-aeblpi.img.7z?dl=0
+https://www.dropbox.com/s/sxm3oirk800m7d4/170420-aebl_p1.img.7z?dl=0
 
-WARNING: The image is ~680MB. This could be important to note for those with slow connections or bandwidth limits.
+WARNING: The image is ~710MB. This could be important to note for those with slow connections or bandwidth limits.
 
-This file is compressed down from it's 2.7GB original image size using the open source, 7zip algorithms.  Your computer may be capable of reading and decompressing 7zip files, but if not, please get 7zip from it's home page:<br>
+This file is compressed down from it's 2.9GB original image size using the open source, 7zip algorithms.  Your computer may be capable of reading and decompressing 7zip files, but if not, please get 7zip from it's home page:<br>
 http://www.7-zip.org/
 
-Did we mention the image is 2.7GB? It is as small as we could make it, thankfully it's not 8GB. Even though it is small(ish) in size, once installed, it will expand to use your entire SD card. so for our own personal use, we use a 64GB SD card. :)
+Did we mention the image is 2.9GB? It is as small as we could make it, thankfully it's not 8GB. Even though it is small(ish) in size, once installed, it will expand to use your entire SD card. so for our own personal use, we use a 64GB SD card. :)
 
 Otherwise... we don't talk much about the size of the image.
 
