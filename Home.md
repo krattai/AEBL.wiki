@@ -2,8 +2,6 @@ Welcome to the AEBL mobile media Github wiki!  (This mirrors the sourceforge wik
 
 NB: Clicking links on this page will take you away from this wiki, unless you < right click > and select "open in new tab"
 
-AEBL Mobile Media Player, changing how we consume media. AEBL is a media player and a digital media platform in use in the IHDN XPO network media system ( http://www.ihdn.ca/Xpo_VI.html ).
-
 As explained on the sourceforge project summary page:
 AEBL is foremost a mobile media distribution and playback framework. It was created to be the core technology that is used in a television ad insertion and digital sign, and further development has opened up many more applications. It currently is designed to run on a raspberry Pi, although it is being ported to other systems.
 
